@@ -1,0 +1,6 @@
+*.exe
+*.log
+__pycache__/
+.vs/
+settings.json*
+
